@@ -1,5 +1,3 @@
-# ⚠️ Riesgos y Mitigación
-
 ## 🚨 Riesgos
 
 - Legales (derechos de autor)

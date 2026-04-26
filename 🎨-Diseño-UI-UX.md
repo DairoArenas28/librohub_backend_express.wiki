@@ -27,7 +27,7 @@ El diseño está orientado a usuarios con conocimientos tecnológicos básicos, 
 
 El diseño de las pantallas, flujos de navegación y estructura visual se encuentra disponible en el siguiente enlace de Miro:
 
-👉 **[Ver diseño en Miro](AQUÍ_PONES_TU_LINK_DE_MIRO)**
+👉 **[[Ver diseño en Miro](AQUÍ_PONES_TU_LINK_DE_MIRO)](https://miro.com/welcomeonboard/TUkxSFJ4RmJnSWUyUGVaQ1JQeHlhZnFIdXA4L2c4clZ1R0Z0dy9WdmtSK2M4UmgvQWtpTTNPNjk2YmJlYTlRbnNhRURadi9CM05mYUNSNGdYMUJERUM4M1Y1OE45YUZLbDdOZnViUzVvekl0SjNvaEhrYm1BUDljNkJrd1ZVeTVnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=644550980154)**
 
 ---
 

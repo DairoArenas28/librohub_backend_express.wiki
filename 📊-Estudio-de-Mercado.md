@@ -1,5 +1,3 @@
-# 📊 Estudio de Mercado
-
 ## 🏢 Competencia
 
 - Wattpad

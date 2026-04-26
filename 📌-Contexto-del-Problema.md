@@ -1,5 +1,3 @@
-# 📌 Contexto del Problema
-
 Actualmente, las plataformas de lectura digital presentan múltiples barreras para usuarios independientes.
 
 ## 🚨 Problemas detectados
